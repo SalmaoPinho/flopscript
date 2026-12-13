@@ -1,0 +1,5 @@
+Gentiy_e_simpliys contador = 0;
+
+Quero_sair_daqui (contador<3) {
+    contador = contador + 1;  ;-; soma um
+}

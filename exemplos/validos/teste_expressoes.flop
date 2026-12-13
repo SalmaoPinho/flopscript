@@ -1,0 +1,5 @@
+Gentiy_e_simpliys idade = 20;
+Gentiy_e_simpliys resultado = idade >= 18;
+Gentiy_e_simpliys faixa = idade >= 18 && idade <= 60;
+Gentiy_e_simpliys fora = idade < 18 || idade > 60;
+Gentiy_e_simpliys combinado = idade > 10 && idade < 30 || idade == 50;

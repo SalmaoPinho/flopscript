@@ -1,0 +1,5 @@
+Gentiy_e_simpliys idade = 18;
+
+Serviu (idade | 18) {
+    Hello_Dubai("Teste");
+}

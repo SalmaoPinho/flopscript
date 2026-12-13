@@ -1,0 +1,11 @@
+Gentiy_e_simpliys idade = 20;
+
+Serviu (idade >= 18) {
+    Hello_Dubai("Maior de idade");
+}
+Serviu_no_Flop (idade == 17) {
+    Hello_Dubai("Quase maior de idade");
+}
+Flopou {
+    Hello_Dubai("Menor de idade");
+}

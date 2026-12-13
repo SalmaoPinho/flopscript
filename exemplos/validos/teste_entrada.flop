@@ -1,0 +1,6 @@
+Gentiy_e_simpliys idade;
+
+Acho_Auge(idade);
+
+Hello_Dubai("Sua idade e:");
+Hello_Dubai(idade);

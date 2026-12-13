@@ -1,0 +1,7 @@
+;-; comentario de linha
+S2
+comentario de
+varias linhas
+S2
+
+Hello_Dubai("isto ;-; nao e comentario");

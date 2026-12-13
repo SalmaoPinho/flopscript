@@ -1,0 +1,7 @@
+Gentiy_e_simpliys idade = 18;
+Gentiy_e_simpliys altura = 10;
+
+idade = altura + 5;
+
+Hello_Dubai(idade);
+Acho_Auge(altura);

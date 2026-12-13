@@ -1,0 +1,10 @@
+;-; Programa de teste
+
+Gentiy_e_simpliys idade = 20;
+
+S2
+Este comentario ocupa
+varias linhas.
+S2
+
+Hello_Dubai(idade);

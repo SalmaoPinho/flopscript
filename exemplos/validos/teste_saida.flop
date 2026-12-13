@@ -1,0 +1,6 @@
+Gentiy_e_simpliys idade = 20;
+
+Hello_Dubai("Ola, mundo!");
+Hello_Dubai(idade);
+Hello_Dubai(10 + 5 * 2);
+Hello_Dubai(idade >= 18 && idade <= 60);

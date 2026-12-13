@@ -1,0 +1,7 @@
+Gentiy_e_simpliys idade = 18;
+
+Passada idade;
+
+Serviu (idade >= 18) {
+    Passada idade + 5;
+}

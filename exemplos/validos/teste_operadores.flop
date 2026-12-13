@@ -1,0 +1,9 @@
+Gentiy_e_simpliys idade = 18;
+
+Serviu (idade >= 18 && idade <= 60) {
+    Hello_Dubai("Condicao atendida");
+}
+
+Serviu (idade == 18 || idade != 20) {
+    Hello_Dubai("Outra condicao");
+}

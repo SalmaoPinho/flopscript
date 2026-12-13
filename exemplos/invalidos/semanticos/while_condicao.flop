@@ -1,0 +1,5 @@
+Solzinho_tumblr nome = "Maria";
+
+Quero_sair_daqui (nome) {
+    Hello_Dubai("Oi");
+}
